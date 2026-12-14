@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=3, initial-scale=1.0">
+    <title>flex</title>
+</head>
+
+<body>
+    <style>
+        .main {
+            display: flex;
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+            flex-direction: row;
+            /* flex-direction: row-reverse; */
+            /* justify-content: center; */
+            /* justify-content: end; */
+            /* justify-content: space-around; */
+            /* justify-content: space-between; */
+            justify-content: space-evenly;
+            height: 100vh;
+            align-items: center;
+        }
+
+        .sub {
+            height: 100px;
+            width: 100px;
+            text-align: center;
+            align-content: center;
+            background-color: red;
+            margin: 10px;
+        }
+    </style>
+    <div class="main">
+        <div class="sub">A</div>
+        <div class="sub">B</div>
+        <div class="sub">C</div>
+        <div class="sub">D</div>
+    </div>
+
+</body>
+
+</html>
