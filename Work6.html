@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work 6</title>
+</head>
+
+<body>
+    <style>
+
+        body {
+            background: #f0f2ff;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            width: 100%;
+        }
+
+
+        header {
+            width: 100%;
+            padding: 35px 8%;
+        }
+
+        nav {
+            padding-right: 15%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 45px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+        }
+
+
+        .content {
+            width: 50%;
+        }
+
+        .content h1 {
+            font-size: 50px;
+            color: #111;
+            margin-bottom: 20px;
+        }
+
+        .content h1 span {
+            color: #ff0000;
+        }
+
+        .content p {
+            font-size: 16px;
+            font-weight: bold;
+            color: #555;
+            line-height: 24px;
+            margin-bottom: 30px;
+            width: 350px;
+        }
+
+
+        .btn {
+            display: inline-block;
+            background: #111;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #ff0000;
+        }
+
+        /* Image */
+
+        .image-box {
+            width: 50%;
+            height: 580px;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .circle {
+            position: absolute;
+            width: 580px;
+            height: 580px;
+            background: #ff0000;
+            border-radius: 50%;
+        }
+
+        .image-box img {
+            height: 580px;
+            width: auto;
+            position: relative;
+        }
+
+        .about,
+        .academics,
+        .gallery,
+        .skills,
+        .feedback {
+            min-height: 100vh;
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        section h1 {
+            font-size: 40px;
+        }
+
+
+        @media (max-width: 768px) {
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .home {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 50px;
+            }
+
+            .content {
+                width: 100%;
+            }
+
+            .content h1 {
+                font-size: 35px;
+            }
+
+            .image-box {
+                width: 100%;
+                height: 400px;
+            }
+
+            .circle {
+                width: 350px;
+                height: 350px;
+            }
+
+            .image-box img {
+                height: 400px;
+                max-width: 100%;
+            }
+        }
+    </style>
+
+    <header>
+        <nav>
+            <a href="">HOME</a>
+            <a href="">ABOUT ME</a>
+            <a href="">ACADEMICS</a>
+            <a href="">GALLERY</a>
+            <a href="">SKILLS</a>
+            <a href="">FEEDBACK</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+
+        <div class="content">
+
+            <h1>I,m <span>Ansalna K S</span></h1>
+
+            <p>
+                This is My Official Website to shows all Details and Activities
+            </p>
+
+            <a href="#" class="btn">LOGIN</a>
+
+        </div>
+
+        <div class="image-box">
+
+            <div class="circle"></div>
+
+            <img src="miss stiker.png" alt="Girl">
+
+        </div>
+
+    </section>
+
+
+</body>
+
+</html>
