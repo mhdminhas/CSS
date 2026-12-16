@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid</title>
+</head>
+
+<body>
+
+    <style>
+        .main {
+            display: grid;
+            /* grid-template-columns: 100px auto auto;
+            grid-template-rows: 100px auto; */
+            /* gap: 10px; */
+            grid-template-columns: repeat(3, 50px);
+            grid-template-rows: repeat(3, 50px);
+            /* gap: 10px 20px; */
+            grid-row-gap: 10px;
+            grid-column-gap: 20px;
+        }
+
+        .sub {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            font-size: 25px;
+            align-content: center;
+        }
+    </style>
+
+    <div class="main">
+        <div class="sub">1</div>
+        <div class="sub">2</div>
+        <div class="sub">3</div>
+        <div class="sub">4</div>
+        <div class="sub">5</div>
+        <div class="sub">6</div>
+    </div>
+
+</body>
+
+</html>
